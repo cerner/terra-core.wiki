@@ -1,6 +1,11 @@
 ## CI test
 We use [nightwatch](http://nightwatchjs.org/) to run our CI test suites across supported browsers automatically. All configs for nightwatch can be found in [terra-toolkit](https://github.com/cerner/terra-ui/blob/master/packages/terra-toolkit/lib/nightwatch.json)
 
+### Syntax Guide
+Prefer to use `expect` syntax, which provide much more functionalities. Like [before()](http://nightwatchjs.org/api#expect-before) can help use to test asynchronous function more efficient and reliable.
+
+You can follow this [example code in slide panel](https://github.com/cerner/terra-core/blob/master/packages/terra-slide-panel/tests/nightwatch/slide-panel-spec.js). 
+
 ### Terra Toolkit documentation
 CI test doc can be found in [here](https://github.com/cerner/terra-ui/tree/master/packages/terra-toolkit/docs)
 
