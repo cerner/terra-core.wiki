@@ -1,0 +1,117 @@
+## terra-i18n
+
+I18nProvider:
+`I18nProvider` is the wrapper of `IntlProvider`. `I18nProvider` will accept an array of children instead of only one child.
+
+i18nLoader:
+`i18nLoader` is the loader to guarantee intl polyfill and locale data loaded before the component rendering.
+
+terra-i18n relied on the [react-intl](https://github.com/yahoo/react-intl) to provide the translation functionality.
+
+### How to use i18nLoader with I18nProvider
+i18nLoader should be loaded only once. I18nProvider can be used multiple times.
+
+```javascript
+import { I18nProvider, i18nLoader } from 'terra-i18n';
+
+class BaseApp extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      load: false,
+      locale: props.locale,
+      messages: props.messages,
+    };
+    this.handleLocaleChange = this.handleLocaleChange.bind(this);
+  }
+
+  componentDidMount() {
+    // make sure the asynchronous setState rerun after initial rendering
+    i18nLoader(this.props.locale, this.setState, this);
+  }
+
+  render() {
+    // returns nothing if locale data is not ready
+    if (!this.state.load) return null;
+    return (
+      <I18nProvider locale={this.state.locale} messages={this.state.messages} >
+        ...
+      </I18nProvider>
+    );
+  }
+}
+
+export default BaseApp;
+```
+
+### Pass translated message as props
+
+Assumption, the `Component` has an ancestor of I18nProvider. Like:
+
+```javascript
+<I18nProvider>
+  ...
+  <Component/>
+  ...
+</I18nProvider>
+```
+
+```javascript
+import React, { PropTypes } from 'react';
+import { injectIntl, intlShape } from 'react-intl';
+
+// Assume we have following translation
+// {
+//   'Terra.hello': 'Welcome',
+//   'Terra.name': 'Welcome, {name}',
+// }
+const Component = ({ intl }) => (
+  <span title={ intl.formatMessage({ id: 'Terra.hello' }) }>
+    { intl.formatMessage({ id: 'Terra.hello' }, { name: 'Terra' }) }  
+  </span>
+);
+
+Component.propTypes = {
+    intl: intlShape.isRequired,
+};
+
+export default injectIntl(Component);
+```
+
+### Display transalated message without default message fallback
+
+If you just want to display translated message, you can try to use [FormattedMessage](https://github.com/yahoo/react-intl/wiki/Components#formattedmessage).
+
+```javascript
+import React from 'react';
+import { FormattedMessage } from 'react-intl';
+
+const Component = () => (
+  <FormattedMessage id='Terra.hello' values={{ name: 'Terra' }} />
+)
+
+export default Component;
+```
+
+### Display transalated message with message fallback
+
+Provide the default message for the translation by using `defaultMessages`.
+
+```javascript
+import React from 'react';
+import { FormattedMessage } from 'react-intl';
+
+const message = defineMessages({
+  greeting: {
+    id: 'Terra.hello',
+    description: 'Message to greet the user.',
+    defaultMessage: 'Wecome Terra',
+  },
+});
+
+const Component = () => (
+  <FormattedMessage {...message.greeting} />
+)
+
+export default Component;
+```
