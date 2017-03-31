@@ -115,3 +115,7 @@ const Component = () => (
 
 export default Component;
 ```
+
+# Use terra-i18n in react_on_rails
+
+React_on_rails provide the [doc on i18n](https://github.com/shakacode/react_on_rails/blob/8cb06ed35cb5c2c453bcc193282b4c091574c1b7/docs/basics/i18n.md#how-to-add-i18n).
