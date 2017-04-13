@@ -25,4 +25,4 @@ It's still on the construction. But you can manually test in chrome:
 1. Run `terra-site` locally, or set `browser.pause(100000)` in your nightwatch test.
 2. Hit the url, which starts with `http://localhost:8080/#/tests/{component}/`, you also can hit the url by your IP address in your IE VM.
 
-You can also setup the automatical chrome test locally by following [this instruction](http://nightwatchjs.org/getingstarted#chromedriver).
+You can also setup the automatical chrome test locally by following [this instruction](http://nightwatchjs.org/gettingstarted/#chromedriver).
