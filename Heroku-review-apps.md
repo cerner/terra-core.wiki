@@ -15,6 +15,22 @@ The app name should start with `terra-core-deployed` and follow with the PR numb
 2. Get all logs for specified PR review app.
   - `heroku logs -a terra-core-deployed-326 -n 1000 > log.file` will output recent 1000 messages to your specifed log file in local. The messages are coming from Heroku log stream service([link](https://devcenter.heroku.com/articles/logging)).
 
+### Heroku config
+1. Heroku review apps require `app.json` to config dyno environment. [Heroku doc](https://devcenter.heroku.com/articles/app-json-schema) and [Terra-core config](https://github.com/cerner/terra-core/blob/master/app.json)
+
+2. Add script into package.json to do `prebuild` work(install lerna) before `npm run bootstrap`.
+  - `"heroku-prebuild": "..."`
+
+3. Add script into package.json to do `postbuild` work(install devDependencies and build assets) after `npm install`.
+  - `"heroku-postbuild": "..."`
+
+4. Add `engines` into package.json to config node version to 6.9.4 .
+```
+"engines": {
+  "node": "6.9.4"
+},
+```
+
 ### View review app pipeline in Heroku dashboard
 1. Heroku default dashboard. After you have been added as collaborator, you should see `terra-core-deployed` in your app list.
 ![dashboard](https://cloud.githubusercontent.com/assets/3724179/25870771/ed4c707c-34ca-11e7-942b-f8e85eb11229.png)
