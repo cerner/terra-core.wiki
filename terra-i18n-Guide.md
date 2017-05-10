@@ -8,6 +8,11 @@ i18nLoader:
 
 terra-i18n relied on the [react-intl](https://github.com/yahoo/react-intl) to provide the translation functionality.
 
+### Install and config I18nAggregatorPlugin
+[I18nAggregatorPlugin](https://github.com/cerner/terra-core/tree/master/packages/terra-i18n-plugin) is the webpack plugin used to guarantee all UI translations generated from different components and saved in one place. 
+
+`I18nAggregatorPlugin` webpack config is in [here](https://github.com/cerner/terra-core/blob/master/packages/terra-site/webpack.config.js#L70)
+
 ### How to use i18nLoader with I18nProvider
 i18nLoader should be loaded only once. I18nProvider can be used multiple times.
 
