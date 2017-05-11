@@ -1,3 +1,11 @@
+- [CI test](#ci-test)
+  * [Syntax Guide](#syntax-guide)
+  * [Terra Toolkit documentation](#terra-toolkit-documentation)
+  * [Debug](#debug)
+    + [Debug in Phantomjs](#debug-in-phantomjs)
+  * [Default browser](#default-browser)
+  * [Chrome browser](#chrome-browser)
+
 ## CI test
 We use [nightwatch](http://nightwatchjs.org/) to run our CI test suites across supported browsers automatically. All configs for nightwatch can be found in [terra-toolkit](https://github.com/cerner/terra-ui/blob/master/packages/terra-toolkit/lib/nightwatch.json)
 
@@ -16,6 +24,16 @@ If you just want to run tests in one config with all error details, please run i
 ```shell
 ./node_modules/terra-toolkit/lib/scripts/nightwatch-process.js --config tests/nightwatch.conf.js -e default-tiny --verbose
 ```
+#### Debug in Phantomjs
+1. Create a `test.js` file used for phantomjs testing: [test.js gist](https://gist.github.com/windse7en/db016325112fe2b56363a4de10418027)
+2. Change directoring to `packages/terra-toolkit/`
+3. Run following command to open phantomjs in remote debugger mode and autorun `test.js`. [Phantomjs CLI link](http://phantomjs.org/api/command-line.html)
+```
+$ node_modules/phantomjs-prebuilt/bin/phantomjs --remote-debugger-port=9000 --remote-debugger-autorun=true /~path~/test.js i18n-tests/default
+```
+Required two arguments:
+1. First one `/~path~/test.js` is the `test.js` file path.
+2. Second one is the url path after `http://localhost:8080/#/tests/`.
 
 ### Default browser
 Nightwatch will run all CI tests on phatomJS by default.
