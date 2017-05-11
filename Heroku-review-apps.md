@@ -1,3 +1,9 @@
+- [Heroku reviews app](#heroku-reviews-app)
+  * [Access to the deployed app](#access-to-the-deployed-app)
+  * [Get reivew apps information](#get-reivew-apps-information)
+  * [Heroku config](#heroku-config)
+  * [View review app pipeline in Heroku dashboard](#view-review-app-pipeline-in-heroku-dashboard)
+
 ## Heroku reviews app
 We currently use Heroku review apps to provide the PR automatic deployment to accelerate the functional verification spped. The introduction can be found in here: [Heroku review apps link](https://devcenter.heroku.com/articles/github-integration-review-apps)
 
