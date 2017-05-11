@@ -1,3 +1,11 @@
+  * [terra-i18n](#terra-i18n)
+    + [Install and config I18nAggregatorPlugin](#install-and-config-i18naggregatorplugin)
+    + [How to use i18nLoader with I18nProvider](#how-to-use-i18nloader-with-i18nprovider)
+    + [Pass translated message as props](#pass-translated-message-as-props)
+    + [Display transalated message without default message fallback](#display-transalated-message-without-default-message-fallback)
+    + [Display transalated message with message fallback](#display-transalated-message-with-message-fallback)
+- [Use terra-i18n in react_on_rails](#use-terra-i18n-in-react-on-rails)
+
 ## terra-i18n
 
 I18nProvider:
