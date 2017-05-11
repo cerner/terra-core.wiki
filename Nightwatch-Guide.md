@@ -26,8 +26,9 @@ If you just want to run tests in one config with all error details, please run i
 ```
 #### Debug in Phantomjs
 1. Create a `test.js` file used for phantomjs testing: [test.js gist](https://gist.github.com/windse7en/db016325112fe2b56363a4de10418027)
-2. Change directoring to `packages/terra-toolkit/`
-3. Run following command to open phantomjs in remote debugger mode and autorun `test.js`. [Phantomjs CLI link](http://phantomjs.org/api/command-line.html)
+2. `npm start` run the dev server.
+3. Change directoring to `packages/terra-toolkit/`
+4. Run following command to open phantomjs in remote debugger mode and autorun `test.js`. [Phantomjs CLI link](http://phantomjs.org/api/command-line.html)
 ```
 $ node_modules/phantomjs-prebuilt/bin/phantomjs --remote-debugger-port=9000 --remote-debugger-autorun=true /~path~/test.js i18n-tests/default
 ```
