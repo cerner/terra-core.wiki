@@ -1,4 +1,3 @@
-## terra-i18n-plugin
 The [terra-i18n-plugin package](https://github.com/cerner/terra-core/tree/master/packages/terra-i18n-plugin) contains the `I18nAggregatorPlugin` which is a webpack plugin used to guarantee that all UI translations generated from different components are saved in one place.
 
 The `I18nAggregatorPlugin` does this by searching for translation files in the `translations` directory of each component listed as a dependency within  `package.json`. For each supported locale, the plugin extracts the message-translation pairs from the translation file for each component and aggregates them into a single translation file. Once compiled, the aggregated translation files are placed into an `aggregated-translations` directory that can then be loaded by the `I18nProvider` in [terra-i18n](https://github.com/cerner/terra-core/tree/master/packages/terra-i18n).
@@ -66,7 +65,7 @@ and the `SearchBar` translation file `en.json` contains:
 }
 ```
 
-Then, the resulted aggregated translation file `en.json` contains:
+Thus, the resulted aggregated translation file `en.json` contains:
 ```javascript
 {
   "Terra.Button.submit": "Submit",
