@@ -3,6 +3,7 @@
   * [Get reivew apps information](#get-reivew-apps-information)
   * [Heroku config](#heroku-config)
   * [View review app pipeline in Heroku dashboard](#view-review-app-pipeline-in-heroku-dashboard)
+  * [Roll back in master app](#roll-back-in-master-app)
 
 ## Heroku reviews app
 We currently use Heroku review apps to provide the PR automatic deployment to accelerate the functional verification spped. The introduction can be found in here: [Heroku review apps link](https://devcenter.heroku.com/articles/github-integration-review-apps)
@@ -36,6 +37,10 @@ The app name should start with `terra-core-deployed` and follow with the PR numb
   "node": "6.9.4"
 },
 ```
+
+### Roll back in master app
+In Heroku app activity tab, we can roll the master back to previous commit.
+![activity tab](https://cloud.githubusercontent.com/assets/3724179/26004887/e9800f38-36fc-11e7-941b-5fdae2074d28.png)
 
 ### View review app pipeline in Heroku dashboard
 1. Heroku default dashboard. After you have been added as collaborator, you should see `terra-core-deployed` in your app list.
