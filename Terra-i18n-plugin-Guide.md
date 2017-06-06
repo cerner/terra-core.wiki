@@ -4,6 +4,15 @@ The `I18nAggregatorPlugin` does this by searching for translation files in the `
 
 **Note**: The plugin only considers the translation files that match the supported locale configuration.
 
+### How to resolve the `en.js` path?
+To resolve all translated file path in the `aggregated-translations` directory, please add following config into `webpack.config`.
+```javascript
+ resolve: {
+    extensions: ['.js', '.jsx'],
+    modules: [path.resolve(__dirname, 'aggregated-translations'), 'node_modules'],
+```
+Example in terra-site in this [link](https://github.com/cerner/terra-core/blob/master/packages/terra-site/webpack.config.js#L85).
+
 ### How to add the I18nAggregatorPlugin
 In the webpack config file, add the `I18nAggregatorPlugin` to the plugin property. Then supply the plugin with the following:
 * `baseDirectory`: the desired directory to create the `aggregated-translations` directory in.
