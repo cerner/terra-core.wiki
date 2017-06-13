@@ -35,7 +35,7 @@ $ node_modules/phantomjs-prebuilt/bin/phantomjs --remote-debugger-port=9000 --re
 Required two arguments:
 - 1). First one `/~path~/test.js` is the `test.js` file path.
 - 2). Second one is the url path after `http://localhost:8080/#/tests/`.
-5. Hit the url in your browser to see the Phantomjs output.
+5. Hit the url(`http://localhost:9000/`) in your browser to see the Phantomjs output.
 
 ### Default browser
 Nightwatch will run all CI tests on phatomJS by default.
