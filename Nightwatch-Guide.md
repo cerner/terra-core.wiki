@@ -33,8 +33,9 @@ If you just want to run tests in one config with all error details, please run i
 $ node_modules/phantomjs-prebuilt/bin/phantomjs --remote-debugger-port=9000 --remote-debugger-autorun=true /~path~/test.js i18n-tests/default
 ```
 Required two arguments:
-1. First one `/~path~/test.js` is the `test.js` file path.
-2. Second one is the url path after `http://localhost:8080/#/tests/`.
+- 1). First one `/~path~/test.js` is the `test.js` file path.
+- 2). Second one is the url path after `http://localhost:8080/#/tests/`.
+5. Hit the url in your browser to see the Phantomjs output.
 
 ### Default browser
 Nightwatch will run all CI tests on phatomJS by default.
