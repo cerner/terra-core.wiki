@@ -39,7 +39,7 @@ Terra supports the following locales:
 * `pt`
 
 ## Translation Support
-Terra Core provides translations in the following languages for a set of our components:
+Terra provides translations in the following languages for a set of our components:
 * `en`
 * `en-US`
 * `en-GB`
