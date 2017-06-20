@@ -27,8 +27,9 @@ This includes the following:
 ## Internationalization (I18n) Support
 This includes the following:
 * Allowing space in user interfaces for translation into languages that require more characters
-* Allowing the ability to set locale. This is used by terra components to set translations.
+* Displaying icons in the correct directionality between LTR and RTL
 
+## Localization Support
 Terra supports the following locales:
 * `en`
 * `en-US`
@@ -38,7 +39,6 @@ Terra supports the following locales:
 * `fr`
 * `pt`
 
-## Translation Support
 Terra provides translations in the following languages for a set of our components:
 * English `en`
 * English (US) `en-US`
