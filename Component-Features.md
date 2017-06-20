@@ -40,13 +40,13 @@ Terra supports the following locales:
 
 ## Translation Support
 Terra provides translations in the following languages for a set of our components:
-* `en`
-* `en-US`
-* `en-GB`
-* `es`
-* `de`
-* `fr`
-* `pt`
+* English `en`
+* English (US) `en-US`
+* English (Global) `en-GB`
+* Spanish `es`
+* German `de`
+* French `fr`
+* Portuguese `pt`
 
 The following terra components are provided with translations:
 * [Terra Demographics Banner](https://www.npmjs.com/package/terra-demographics-banner)
