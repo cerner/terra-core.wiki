@@ -5,6 +5,8 @@
     + [Display transalated message without default message fallback](#display-transalated-message-without-default-message-fallback)
     + [Display transalated message with message fallback](#display-transalated-message-with-message-fallback)
 - [Use terra-i18n in react_on_rails](#use-terra-i18n-in-react-on-rails)
+- [FAQ](#faq)
+    + [How do I](#how-do-i)
 
 ## terra-i18n
 
@@ -132,3 +134,8 @@ export default Component;
 # Use terra-i18n in react_on_rails
 
 React_on_rails provide the [doc on i18n](https://github.com/shakacode/react_on_rails/blob/8cb06ed35cb5c2c453bcc193282b4c091574c1b7/docs/basics/i18n.md#how-to-add-i18n).
+
+# FAQ
+## How do I:
+1. Add I18n functionality to my application?
+- Please follow the [internationalization section](https://github.com/cerner/terra-core#internationalizationi18n) to add it.
