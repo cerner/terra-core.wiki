@@ -69,7 +69,7 @@ The `Button` translation file `en.json` contains:
 and the `SearchBar` translation file `en.json` contains:
 ```javascript
 {
-  "Terra.SearchBar.search": "Submit",
+  "Terra.SearchBar.search": "Search",
   "Terra.SearchBar.filter": "Filter"
 }
 ```
@@ -80,7 +80,7 @@ Thus, the resulted aggregated translation file `en.json` contains:
   "Terra.Button.submit": "Submit",
   "Terra.Button.open": "Open",
   "Terra.Button.close": "Close",
-  "Terra.SearchBar.search": "Submit",
+  "Terra.SearchBar.search": "Search",
   "Terra.SearchBar.filter": "Filter"
 }
 ```
