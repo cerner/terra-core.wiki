@@ -139,3 +139,5 @@ React_on_rails provide the [doc on i18n](https://github.com/shakacode/react_on_r
 ## How do I:
 1. Add I18n functionality to my application?
 - Please follow the [internationalization section](https://github.com/cerner/terra-core#internationalizationi18n) to add it.
+2. Consume translations in CDN?
+- Follow the [webpack wiki doc](https://github.com/webpack/docs/wiki/configuration#outputpublicpath) to config CDN public path.
