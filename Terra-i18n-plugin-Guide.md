@@ -27,7 +27,7 @@ plugins: [
   ],
 ```
 
-An full example can be found [here](https://github.com/cerner/terra-core/blob/master/packages/terra-site/webpack.config.js#L70).
+An full example can be found [here](https://github.com/cerner/terra-core/blob/master/packages/terra-site/webpack.config.js#L89-L92).
 
 ### How to Create Translation Files
 To create translations for a component, create a `translations` folder within your component package. Then for each supported locale, create a JSON file using the local code as the file name. Supply the JSON with key-value pairs such that the key is the message name and the value is the message translation.
