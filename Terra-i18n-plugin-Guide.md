@@ -11,7 +11,7 @@ To resolve all translated file path in the `aggregated-translations` directory, 
     extensions: ['.js', '.jsx'],
     modules: [path.resolve(__dirname, 'aggregated-translations'), 'node_modules'],
 ```
-Example in terra-site in this [link](https://github.com/cerner/terra-core/blob/master/packages/terra-site/webpack.config.js#L85).
+Example in terra-site in this [link](https://github.com/cerner/terra-core/blob/master/packages/terra-site/webpack.config.js#L97).
 
 ### How to add the I18nAggregatorPlugin
 In the webpack config file, add the `I18nAggregatorPlugin` to the plugin property. Then supply the plugin with the following:
