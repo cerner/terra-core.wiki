@@ -15,6 +15,7 @@ We've built our components with a mobile-first approach to media queries.
 
 ### Media Query Breakpoints
 The following media queries are used within our components.
+
 | Alias | Media Query |
 |-------|-------------|
 | default | no media query |
