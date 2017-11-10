@@ -11,12 +11,18 @@ Components are tested in the following browsers.
 | Safari & Mobile Safari      | Current |
 
 ## Responsive Support
-We've built our components with a mobile-first approach to media queries. The following media queries are used within our components.
-* `@media screen and (min-width: 544px)`
-* `@media screen and (min-width: 768px)`
-* `@media screen and (min-width: 992px)`
-* `@media screen and (min-width: 1216px)`
-* `@media screen and (min-width: 1440px)`
+We've built our components with a mobile-first approach to media queries. 
+
+### Media Query Breakpoints
+The following media queries are used within our components.
+| Alias | Media Query |
+|-------|-------------|
+| default | no media query |
+| tiny |`@media screen and (min-width: 544px)`|
+| small |`@media screen and (min-width: 768px)`|
+| medium |`@media screen and (min-width: 992px)`|
+| large |`@media screen and (min-width: 1216px)`|
+| huge |`@media screen and (min-width: 1440px)`|
 
 ## Mobile Support
 This includes the following:
