@@ -6,7 +6,7 @@
   * [Roll back in master app](#roll-back-in-master-app)
 
 ## Heroku reviews app
-We currently use Heroku review apps to provide the PR automatic deployment to accelerate the functional verification spped. The introduction can be found in here: [Heroku review apps link](https://devcenter.heroku.com/articles/github-integration-review-apps)
+We currently use Heroku review apps to provide the PR automatic deployment to accelerate functional verification speed. The introduction can be found in here: [Heroku review apps link](https://devcenter.heroku.com/articles/github-integration-review-apps)
 
 ### Access to the deployed app
 1. You must have a Heroku account. [Follow this guide](http://docs.railsbridge.org/installfest/create_a_heroku_account) to create your account.
@@ -14,7 +14,7 @@ We currently use Heroku review apps to provide the PR automatic deployment to ac
 3. Download Heroku cli
 4. Run `heorku login` with your credential.
 
-### Get reivew apps information
+### Get review apps information
 The app name should start with `terra-core-deployed` and follow with the PR number. For example: `terra-core-deployed-pr-326`. [example PR with review app](https://github.com/cerner/terra-core/pull/326) 
 
 1. To get bash on the review app.
