@@ -34,7 +34,7 @@ To uplift your app to use the new terra-core components which now use React 16, 
 - For the React 16 enzyme adapter, the render method throws heap memory exceptions if you are running render on a component that uses a portal. For our case, we relied on our nightwatch and wdio tests to test the scenarios where we had to test a fully rendered component with a portal. [Related issue](https://github.com/airbnb/enzyme/issues/1485)
 
 ### WDIO Tests
-- Uplift your `terra-toolkit dependenc`y to `>= 2.7.0`.
+- Uplift your `terra-toolkit` dependency to `>= 2.7.0`.
 - In React 16, [data-reactroot] was removed from the react components. We used this selector previously to take a screenshot of a WDIO test. To account for this change, implement the following:
   - Create a base test wrapper with an id like in this [commit](https://github.com/cerner/terra-core/commit/01273b86603131327edd6110f185d8abf1c11aa7#diff-01cf87b90cd7df35ea9fbaa6355a7b21R8).
   - Add a `terra.selector` value to the `wdio.conf.js` file like in this [commit](https://github.com/cerner/terra-core/commit/01273b86603131327edd6110f185d8abf1c11aa7#diff-c2b12f3e29d36b46344876dbf97bd0f8R43).
