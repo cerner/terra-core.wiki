@@ -1,5 +1,3 @@
-# Terra Button v2.0.0 Changes
-
 With the release of terra-button v2.0.0, the button and
 button group components have been updated to align to the One Cerner
 Standard Design. With that alignment, there are some noted changes to these
