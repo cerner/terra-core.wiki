@@ -1,4 +1,4 @@
-Terra has been uplifted to be compatible with React 16. Major versions of all the packages inside terra-core have been released to indicate this change. While most of the changes from 15 to 16 are passive, there were a few causes of concerns while we were working on the uplift.
+Terra has been uplifted to be compatible with React 16. Major versions of all the packages inside terra-core have been released to indicate this change. While most of the changes from 15 to 16 are passive, there were a few areas to take note of while we were working on the uplift.
 
 - React 16 removes [data-reactroot] from the React Element
 - Enzyme with react-16 does not work with rendering portals. Given our test coverage with nightwatch and wdio covered these cases, I opted just to remove the render tests.
