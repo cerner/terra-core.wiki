@@ -2,8 +2,8 @@
     + [Install and config I18nAggregatorPlugin](#install-and-config-i18naggregatorplugin)
     + [How to use i18nLoader with I18nProvider](#how-to-use-i18nloader-with-i18nprovider)
     + [Pass translated message as props](#pass-translated-message-as-props)
-    + [Display transalated message without default message fallback](#display-transalated-message-without-default-message-fallback)
-    + [Display transalated message with message fallback](#display-transalated-message-with-message-fallback)
+    + [Display translated message without default message fallback](#display-translated-message-without-default-message-fallback)
+    + [Display translated message with message fallback](#display-translated-message-with-message-fallback)
 - [Use terra-i18n in react_on_rails](#use-terra-i18n-in-react-on-rails)
 - [FAQ](#faq)
     + [How do I](#how-do-i)
@@ -93,7 +93,7 @@ Component.propTypes = {
 export default injectIntl(Component);
 ```
 
-### Display transalated message without default message fallback
+### Display translated message without default message fallback
 
 If you just want to display translated message, you can try to use [FormattedMessage](https://github.com/yahoo/react-intl/wiki/Components#formattedmessage).
 
@@ -108,7 +108,7 @@ const Component = () => (
 export default Component;
 ```
 
-### Display transalated message with message fallback
+### Display translated message with message fallback
 
 Provide the default message for the translation by using `defaultMessages`.
 
