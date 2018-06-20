@@ -38,22 +38,36 @@ This includes the following:
 
 ## Localization Support
 Terra supports the following locales:
+* `ar
 * `en`
 * `en-US`
 * `en-GB`
 * `es`
+* `es-ES`
+* `es-US`
 * `de`
-* `fr`
+* `fr` 
+* `fr-FR`
+* `nl` 
+* `nl-BE`
 * `pt`
+* `pt-BR`
 
 Terra provides translations in the following languages for a set of our components:
+* Arabic `ar`
 * English `en`
 * English (US) `en-US`
 * English (Global) `en-GB`
 * Spanish `es`
+* Spanish (Spain) `es-ES`
+* Spanish (United States) `es-US`
 * German `de`
 * French `fr`
+* French (France) `fr-FR`
+* Dutch `nl`
+* Dutch (Belgium) `nl-BE`
 * Portuguese `pt`
+* Portuguese (Brazil) `pt-BR
 
 The following terra components are provided with translations:
 * [Terra Demographics Banner](https://www.npmjs.com/package/terra-demographics-banner)
