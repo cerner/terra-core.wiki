@@ -69,9 +69,6 @@ Terra provides translations in the following languages for a set of our componen
 * Portuguese `pt`
 * Portuguese (Brazil) `pt-BR
 
-The following terra components are provided with translations:
-* [Terra Demographics Banner](https://www.npmjs.com/package/terra-demographics-banner)
-
 ## LTR / RTL Support
 This includes the following:
 * Styles for LTR / RTL directionality.
