@@ -38,7 +38,7 @@ This includes the following:
 
 ## Localization Support
 Terra supports the following locales:
-* `ar
+* `ar`
 * `en`
 * `en-US`
 * `en-GB`
