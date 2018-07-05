@@ -37,27 +37,11 @@ This includes the following:
 * Displaying icons in the correct directionality between LTR and RTL
 
 ## Localization Support
-Terra supports the following locales:
-* `ar`
-* `en`
-* `en-US`
-* `en-GB`
-* `es`
-* `es-ES`
-* `es-US`
-* `de`
-* `fr` 
-* `fr-FR`
-* `nl` 
-* `nl-BE`
-* `pt`
-* `pt-BR`
-
-Terra provides translations in the following languages for a set of our components:
+Terra supports the following locales and provides translations for a set of our components:
 * Arabic `ar`
 * English `en`
 * English (US) `en-US`
-* English (Global) `en-GB`
+* English (Great Britian) `en-GB`
 * Spanish `es`
 * Spanish (Spain) `es-ES`
 * Spanish (United States) `es-US`
@@ -67,7 +51,7 @@ Terra provides translations in the following languages for a set of our componen
 * Dutch `nl`
 * Dutch (Belgium) `nl-BE`
 * Portuguese `pt`
-* Portuguese (Brazil) `pt-BR
+* Portuguese (Brazil) `pt-BR`
 
 ## LTR / RTL Support
 This includes the following:
