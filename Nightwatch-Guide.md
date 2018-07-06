@@ -1,3 +1,7 @@
+# Deprecated - Use WDIO
+Nightwatch is deprecated. Create WebdriverIO integration tests instead. View terra-toolkit's [Webdriver.io Utility Developer's Guide](https://github.com/cerner/terra-toolkit/blob/master/docs/Wdio_Utility.md).
+
+## Table of Contents
 - [CI test](#ci-test)
   * [Syntax Guide](#syntax-guide)
   * [Terra Toolkit documentation](#terra-toolkit-documentation)
