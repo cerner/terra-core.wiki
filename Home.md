@@ -1,5 +1,7 @@
-# [Release Dependent] Combined Terra Documentation Site
+# Combined Terra Documentation Site
 * https://engineering.cerner.com/terra-ui/#/home/terra-ui/index
+* Release Dependent
 
-# [Master Branch Dependent] `terra-core` Documentation Site
+# `terra-core` Documentation Site
 * https://engineering.cerner.com/terra-core/#/home
+* Master Branch Dependent
