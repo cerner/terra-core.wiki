@@ -112,7 +112,7 @@ onClick
 // Bad
 whenClicked
 ```
-### Use is/has prefix for boolean prop. If boolean prop represents an html boolean attribute, use the html attribute.
+### Use is/has prefix for boolean prop
 ```jsx
 // Good
 isLoading
