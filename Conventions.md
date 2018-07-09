@@ -1,9 +1,10 @@
 ## CSS
  * Follow [Sass guidelines](https://sass-guidelin.es/)
- * Conform with [stylelint](https://github.com/stylelint/stylelint) conventions
+ * Conform with [stylelint](https://github.com/stylelint/stylelint) conventions. Use [stylelint-config-terra](https://github.com/cerner/stylelint-config-terra) to keep in sync
 ## JavaScript
 * Follow [Airbnb javascript guidelines](https://github.com/airbnb/javascript)
 * Conform with [ESlint](http://eslint.org/) conventions
+* Use [browserslist-config-terra](https://github.com/cerner/browserslist-config-terra) for shared list of supported browsers
 ## React
 More information on [React](https://reactjs.org/).
 
@@ -110,6 +111,23 @@ onClick
 
 // Bad
 whenClicked
+```
+### Use is/has prefix for boolean prop. If boolean prop represents an html boolean attribute, use the html attribute.
+```jsx
+// Good
+isLoading
+
+// Bad
+loading
+```
+#### Exceptions
+* If a boolean prop is used to represent an html boolean attribute, use the html attribute name 
+```jsx
+// Good
+<input required />
+
+// Bad
+<input required={isRequired} />
 ```
 ### Use plurals for array props
 
