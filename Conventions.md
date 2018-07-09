@@ -4,17 +4,10 @@
 ## JavaScript
 * Follow [Airbnb javascript guidelines](https://github.com/airbnb/javascript)
 * Conform with [ESlint](http://eslint.org/) conventions
-## [React](https://reactjs.org/)
-  * [Bind function to a component in constructor](#bind-function-to-a-component-in-constructor)
-  * [Prefix event handler with `handle`](#prefix-event-handler-with-handle)
-  * [Functional components vs class components](#functional-components-vs-class-components)
-### [PropTypes](https://github.com/facebook/prop-types#prop-types)
-  * [Minimal Prop Names](#minimal-prop-names)
-  * [Mirror DOM](#mirror-dom)
-  * [Use plurals for array props](#use-plurals-for-array-props)
-  * [Denote required props](#denote-required-props)
+## React
+More information on [React](https://reactjs.org/).
 
-## Bind function to a component in constructor
+### Bind function to a component in constructor
 
 ```jsx
 // Good
@@ -30,7 +23,7 @@ onChange={e => this.handleChange(e)}
 onChange={this.handleChange.bind(this)}
 ```
 
-## Prefix event handler with `handle`
+### Prefix event handler with `handle`
 
 ```jsx
 // Good
@@ -44,7 +37,7 @@ onClick={this.handleOnClick}
 onClick={onClick}
 ```
 
-## Functional components vs Class components
+### Functional components vs Class components
 * Define a functional component if component **does not** require state and/or lifecycle hooks
 * Define a class component if component **requires** state and/or lifecycle hooks
 ```jsx
@@ -63,6 +56,7 @@ class Component extends React.Component {
 ```
 
 ## React PropType Conventions
+More information on React [PropTypes](https://github.com/facebook/prop-types#prop-types).
 
 ### Define propTypes and defaultProps before component implementation
 
